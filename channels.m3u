@@ -541,7 +541,7 @@ https://jmp2.uk/plu-654102ed770cf1000866c307.m3u8
 #EXTINF:-1 tvg-id="ZenLIFEbyStingray.ca@HD" tvg-logo="https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg" group-title="Relax",ZenLIFE by Stingray (1080p)
 https://lotus.stingray.com/manifest/zenlife-zen001-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="CA1400004AE" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400004AE_20260421T141158SQUARE.png" group-title="CTV",CTV News
-https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-8kig2zjcpgxmh.m3u8?ads.device_did=test&ads.device_dnt=0&ads.app_domain=x&ads.app_name=x&ads.ssai_vendor=SSSLIVE&ads.afsdk_params=x&ads.privacy_values=x&ads.private1=x&ads.service_id=CA1400004AE
+https://jmp2.uk/stvp-CA1400004AE
 
 #EXTINF:-1 tvg-id="CA1400005SO" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400005SO_20260505T062255SQUARE.png" group-title="CTV",CTV Laughs
 https://jmp2.uk/stvp-CA1400005SO
